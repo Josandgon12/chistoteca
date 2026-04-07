@@ -1,0 +1,203 @@
+/* Chistoteca Styles */
+
+:root {
+  --primary-color: #4CAF50;
+  --secondary-color: #2196F3;
+  --accent-color: #FF9800;
+  --bg-dark: #363232;
+  --text-dark: #333;
+  --text-light: #666;
+  --white: #ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f9f9f9;
+}
+
+.app-container {
+  max-width: 600px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.menu-view {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.title {
+  font-size: clamp(2rem, 5vw, 2.5rem);
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.subtitle {
+  color: var(--text-light);
+}
+
+.btn-menu {
+  color: var(--white);
+  border: none;
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  border-radius: 50px;
+  cursor: pointer;
+  width: 100%;
+  max-width: 300px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.1s, opacity 0.2s;
+  display: block;
+}
+
+.btn-menu:active {
+  transform: scale(0.98);
+}
+
+.btn-back {
+  margin-bottom: 15px;
+  background: var(--bg-dark);
+  border: none;
+  border-radius: 5px;
+  color: var(--white);
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-back:hover {
+  background: #4a4545;
+}
+
+.form-container {
+  background: #82ca84;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.form-label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+  color: #1a4a1c;
+}
+
+.input-field {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.1);
+  box-sizing: border-box;
+  font-size: 1rem;
+  background: var(--white);
+}
+
+.textarea-field {
+  height: 120px;
+  resize: vertical;
+}
+
+.random-view {
+  text-align: center;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.joke-card {
+  background: var(--secondary-color);
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(33, 150, 243, 0.2);
+  color: var(--white);
+  position: relative;
+}
+
+.joke-category-badge {
+  background: rgba(0,0,0,0.2);
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.85em;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.joke-text {
+  font-size: clamp(1.4em, 4vw, 1.8em);
+  margin: 25px 0;
+  white-space: pre-wrap;
+  line-height: 1.4;
+}
+
+.joke-author {
+  font-style: italic;
+  opacity: 0.9;
+}
+
+.btn-refresh {
+  margin-top: 25px;
+  padding: 12px 28px;
+  cursor: pointer;
+  font-size: 1rem;
+  border-radius: 30px;
+  border: none;
+  background: var(--white);
+  color: var(--secondary-color);
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.search-controls {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+  flex-direction: column;
+}
+
+.joke-item {
+  border-bottom: 1px solid #eee;
+  padding: 20px 0;
+}
+
+.joke-item-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.joke-item-author {
+  font-weight: bold;
+  color: #555;
+}
+
+.joke-item-category {
+  background: #eee;
+  color: #555;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.8em;
+}
+
+.no-results {
+  text-align: center;
+  color: #888;
+  font-style: italic;
+  margin-top: 30px;
+}
